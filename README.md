@@ -17,7 +17,6 @@ A personal portfolio website showcasing my frontend development skills, projects
 
 ## Projects
 - Todo List
-- BookSky – Book Management App
 - Pink Petals Parlour
 - Upcoming Events Website
 
