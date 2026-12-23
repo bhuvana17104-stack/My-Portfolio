@@ -671,28 +671,10 @@ nav a:hover {
     font-size: 28px;
   }
 }
-
 .reveal h2,
 .reveal p {
-  opacity: 0;
-  transform: translateY(25px);
-  transition:
-    opacity 1.5s ease,
-    transform 0.8s ease;
-}
-
-.reveal.is-visible h2,
-.reveal.is-visible p {
   opacity: 1;
   transform: translateY(0);
-}
-
-.reveal.is-visible p {
-  transition-delay: 0.2s;
-}
-
-.reveal.is-visible p:nth-of-type(2) {
-  transition-delay: 0.4s;
 }
 #skills {
   padding: 45px 8%;
